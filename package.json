@@ -1,0 +1,23 @@
+{
+  "name": "ai-search-readiness-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect AI crawler rules, /llms.txt, /sitemap.xml, SSR text-to-script ratio, and JSON-LD entity schemas for B2B websites.",
+  "type": "module",
+  "main": "check.mjs",
+  "bin": {
+    "ai-search-readiness-check": "./check.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "geo",
+    "ai-search",
+    "llms-txt",
+    "json-ld",
+    "robots-txt",
+    "technical-seo"
+  ],
+  "author": "Hithesh M P <founder@aevuratech.in>",
+  "license": "MIT"
+}
